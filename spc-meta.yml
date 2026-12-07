@@ -1,0 +1,24 @@
+# SPC Repository Metadata
+# This file is the authoritative source of repository metadata.
+# Replace placeholders with the appropriate information.
+
+repository:
+  name: "<repository-name>"
+  type: "product" # product | shared | platform
+
+ownership:
+  technical_owners:
+    - role: "<role name>"
+      name: "<optional person name>"
+
+  product_owner:
+    role: "<role name>"
+    name: "<optional person name>"
+
+  delivery_team: "<team | programme | project | division>"
+
+lifecycle:
+  state: "prototype" # prototype | active | maintenance | archived
+
+links:
+  related_repositories: []
