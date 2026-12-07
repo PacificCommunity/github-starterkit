@@ -4,15 +4,21 @@ This repository is a starting point for a new application repository. The files 
 
 ## Steps
 
-1. Clone `github-starterkit` to your computer.
-2. Remove the starter kit's Git history so the new application has its own history: delete the cloned `.git` directory. Do not push to the starter kit repository.
-3. Rename the local directory to your new repository name. Use lowercase, hyphen-separated, product-oriented naming (for example, `fisheries-portal-api`).
-4. Update `README.md` with the application's purpose and relevant instructions.
-5. Update `spc-meta.yml` with the repository name, type, technical owner, applicable product owner and delivery team, lifecycle state and related repositories.
-6. For a public repository, complete `CONTRIBUTING.md` and `SECURITY.md`, including a real private security reporting channel. For a private repository, keep or remove these two files as appropriate.
-7. Add your application files and any technology-specific files such as `.gitignore`, tests and deployment configuration.
-8. Delete this `START-HERE.md` file.
-9. Create the new repository in the approved GitHub organisation, initialise Git locally, commit and push your application to the new repository.
+1. Choose a name for your new repository. Use lowercase, hyphen-separated, product-oriented naming (for example, `fisheries-portal-api`).
+2. Clone only the latest commit with the GitHub CLI. Replace `your-repository-name` with the name you chose.
+
+   ```bash
+   gh repo clone ainsofs-spc/github-starterkit your-repository-name -- --depth 1
+   ```
+
+   Delete the cloned `.git` directory to remove the starter kit commit and remote.
+
+3. Update `README.md` with the application's purpose and relevant instructions.
+4. Update `spc-meta.yml` with the repository name, type, technical owner, applicable product owner and delivery team, lifecycle state and related repositories.
+5. For a public repository, complete `CONTRIBUTING.md` and `SECURITY.md`, including a real private security reporting channel. For a private repository, keep or remove these two files as appropriate.
+6. Add your application files and any technology-specific files such as `.gitignore`, tests and deployment configuration.
+7. Delete this `START-HERE.md` file.
+8. Create the new repository in the approved GitHub organisation, initialise Git locally, commit and push your application to the new repository.
 
 ## Minimum governance requirements
 
