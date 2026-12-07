@@ -4,11 +4,13 @@ This repository is a starting point for a new application repository. The files 
 
 ## Steps
 
+Follow these steps to set up your new repository. You can use the [optional setup script](#optional-setup-script) to fill in the project title and description in `README.md` and the metadata in `spc-meta.yml`.
+
 1. Choose a name for your new repository. Use lowercase, hyphen-separated, product-oriented naming (for example, `fisheries-portal-api`).
-2. Clone only the latest commit with the GitHub CLI. Replace `your-repository-name` with the name you chose.
+2. Clone only the latest commit with Git. Replace `fisheries-portal-api` with the name you chose in step 1.
 
    ```bash
-   gh repo clone ainsofs-spc/github-starterkit your-repository-name -- --depth 1
+   git clone --depth 1 https://github.com/ainsofs-spc/github-starterkit.git fisheries-portal-api
    ```
 
    Delete the cloned `.git` directory to remove the starter kit commit and remote.
@@ -28,6 +30,17 @@ This repository is a starting point for a new application repository. The files 
 - Product Owner and Delivery Team are required for active and maintenance repositories.
 - Lifecycle state: `prototype`, `active`, `maintenance` or `archived`.
 - Repository type: `product`, `shared` or `platform`.
+
+## Optional setup script
+
+Run the setup helper with Python 3.9 or newer to update the project title and description in `README.md` and fill in `spc-meta.yml`.
+
+```bash
+python3 -m pip install ruamel.yaml
+python3 scripts/setup_project.py
+```
+
+Press Enter at any prompt to keep the current value. Rerun the helper whenever you have more details. Once you no longer need it, delete `scripts/setup_project.py`.
 
 ## Optional additions
 

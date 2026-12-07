@@ -2,10 +2,12 @@
 
 # Project Name
 
+<!-- project-description:start -->
 Short description of the repository, including:
 - What it is
 - What it does
 - Who it is for
+<!-- project-description:end -->
 
 For repository ownership, lifecycle and classification information, see [spc-meta.yml](./spc-meta.yml).
 
