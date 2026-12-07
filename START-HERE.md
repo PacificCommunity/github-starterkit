@@ -47,3 +47,14 @@ Press Enter at any prompt to keep the current value. Rerun the helper whenever y
 Use a suitable `.gitignore` for your application language. Depending on the project, consider `LICENSE` (after approval of licensing terms), `CODE_OF_CONDUCT.md`, `CHANGELOG.md`, and GitHub issue/pull request templates. These are not additional mandatory files under the referenced governance model.
 
 Source: Architecture - GitHub Organisation Model for SPC v0.4 (22 September 2026), sections 5-7 and appendices. Templates are adapted for direct cloning and use.
+
+## Repository standards checks
+
+The GitHub Actions workflow checks application repositories on pull requests and
+pushes to the default branch. It checks repository naming, required files,
+ownership and lifecycle metadata, and the starter security contact placeholder.
+
+During review, confirm that the repository name is product-oriented, the README
+explains the application and how to use it, and the application-specific files
+are present. For public repositories, confirm that the contribution guidance
+is complete and the documented private security reporting channel works.
