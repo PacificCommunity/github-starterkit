@@ -10,7 +10,7 @@ Follow these steps to set up your new repository. You can use the [optional setu
 2. Clone only the latest commit with Git. Replace `fisheries-portal-api` with the name you chose in step 1.
 
    ```bash
-   git clone --depth 1 https://github.com/ainsofs-spc/github-starterkit.git fisheries-portal-api
+   git clone --depth 1 https://github.com/PacificCommunity/github-starterkit.git fisheries-portal-api
    ```
 
    Delete the cloned `.git` directory to remove the starter kit commit and remote.
