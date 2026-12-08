@@ -7,7 +7,7 @@ from pathlib import Path
 from ruamel.yaml import YAML
 from ruamel.yaml.error import YAMLError
 
-APPROVED_OWNER = "ainsofs-spc"
+APPROVED_OWNER = "pacificcommunity"
 STARTER_NAME = "github-starterkit"
 REPOSITORY_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PLACEHOLDERS = {
@@ -80,7 +80,8 @@ def validate_metadata(content, name, is_starter, errors):
 
 def validate_repository(root, owner, name, visibility):
     errors = []
-    is_starter = owner.casefold() == APPROVED_OWNER and name == STARTER_NAME
+    normalized_owner = owner.casefold()
+    is_starter = normalized_owner == APPROVED_OWNER and name == STARTER_NAME
 
     def required_file(filename):
         try:
@@ -91,7 +92,7 @@ def validate_repository(root, owner, name, visibility):
             errors.append(f"{filename}: add a readable, non-empty file at the repository root")
         return content
 
-    if owner.casefold() != APPROVED_OWNER:
+    if normalized_owner != APPROVED_OWNER:
         errors.append(f"GitHub organisation: the repository must belong to {APPROVED_OWNER}")
     if not REPOSITORY_NAME.fullmatch(name):
         errors.append("GitHub repository name: use lowercase letters, digits, and single separating hyphens")

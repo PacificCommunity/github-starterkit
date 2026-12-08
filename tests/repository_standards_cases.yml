@@ -2,7 +2,7 @@
 # A null metadata version or file override omits that file from the mock repository.
 defaults:
   repository:
-    owner: ainsofs-spc
+    owner: pacificcommunity
     name: fisheries-portal
     visibility: private
     description: A portal for fisheries data and reports.
@@ -22,7 +22,7 @@ metadata:
     lifecycle:
       state: active
     links:
-      related_repositories: [ainsofs-spc/shared-data]
+      related_repositories: [pacificcommunity/shared-data]
   min_prototype: &min_prototype
     repository:
       <<: *product
@@ -93,11 +93,11 @@ metadata:
   invalid_related_entries:
     <<: *active_product
     links:
-      related_repositories: [ainsofs-spc/shared-data, ' ', 42]
+      related_repositories: [pacificcommunity/shared-data, ' ', 42]
   related_not_a_list:
     <<: *active_product
     links:
-      related_repositories: ainsofs-spc/shared-data
+      related_repositories: pacificcommunity/shared-data
   starter:
     repository:
       name: '<repository-name>'
@@ -165,7 +165,7 @@ cases:
     metadata: mixed_technical_owners
     expected_errors: []
   - id: organisation name is case insensitive
-    repository: {owner: AinSofs-SPC}
+    repository: {owner: PacificCommunity}
     expected_errors: []
   - id: public repository missing both policy files
     repository: {visibility: public}
@@ -272,7 +272,7 @@ cases:
       description: 'Short description of the repository, including:'
     expected_errors: ['README.md: replace the starter title and description']
   - id: starter kit can retain guide and template values
-    repository: {name: github-starterkit}
+    repository: {owner: PacificCommunity, name: github-starterkit}
     metadata: starter
     files: &starter_files
       README.md: '# Project Name'
@@ -300,3 +300,6 @@ cases:
       - 'START-HERE.md:'
       - 'spc-meta.yml: repository.name'
       - 'spc-meta.yml: ownership.technical_owners'
+  - id: starter organisation gets no exception for downstream repositories
+    files: {START-HERE.md: '# Setup guide'}
+    expected_errors: ['START-HERE.md:']
