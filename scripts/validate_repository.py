@@ -101,7 +101,9 @@ def validate_repository(root, owner, name, visibility):
 
     readme = required_file("README.md")
     if not is_starter:
-        if re.search(r"^#\s+Project Name\s*$", readme, re.MULTILINE) or (
+        if "<!-- spc-starter-kit-readme -->" in readme:
+            errors.append("README.md: replace the starter kit README with the project README")
+        elif re.search(r"^#\s+Project Name\s*$", readme, re.MULTILINE) or (
             "Short description of the repository, including:" in readme
         ):
             errors.append("README.md: replace the starter title and description")

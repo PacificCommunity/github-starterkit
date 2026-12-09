@@ -267,6 +267,9 @@ cases:
   - id: starter README title
     files: {README.md: '# Project Name'}
     expected_errors: ['README.md: replace the starter title and description']
+  - id: inherited starter kit README with setup guide already removed
+    files: {README.md: '<!-- spc-starter-kit-readme -->'}
+    expected_errors: ['README.md: replace the starter kit README']
   - id: starter README description
     repository:
       description: 'Short description of the repository, including:'

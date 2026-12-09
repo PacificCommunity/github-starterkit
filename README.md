@@ -1,31 +1,50 @@
-[🚀 START HERE - then delete this line](./START-HERE.md)
+# SPC GitHub Starter Kit
 
-# Project Name
+<!-- spc-starter-kit-readme -->
 
-<!-- project-description:start -->
-Short description of the repository, including:
-- What it is
-- What it does
-- Who it is for
-<!-- project-description:end -->
+Use this template to create an application repository in the Pacific Community
+(SPC) GitHub organisation. It includes a project README scaffold, SPC ownership
+and lifecycle metadata, contribution and security guidance, and an automated
+repository standards check.
 
-For repository ownership, lifecycle and classification information, see [spc-meta.yml](./spc-meta.yml).
+## Create a repository
 
-## ⚡Quick Start
+1. On GitHub, select **Use this template → Create a new repository**.
+2. Select **PacificCommunity** as the owner. Enter a product-oriented name,
+   such as `fisheries-portal-api`, and choose the visibility approved for the
+   project. Leave **Include all branches** unchecked.
+3. Create the repository and follow [START-HERE.md](START-HERE.md) in the new
+   repository to fill in the project details and run the standards check.
 
-Steps to quickly run or use the application.
+If **PacificCommunity** is unavailable in the owner list, ask an organisation
+administrator to create the repository or grant you permission.
 
-## 📦Installation
+## Maintain the starter kit
 
-Instructions to install or set up the application.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for pull request guidelines and
+[SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
-## 💻Development
+Run the validator tests from the repository root with Python 3.12, the version
+used in GitHub Actions.
 
-Information for developers, including:
-- Local development setup
-- Development workflow
-- Environment requirements
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install ruamel.yaml
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python scripts/validate_repository.py \
+  --owner PacificCommunity --name github-starterkit --visibility public
+```
 
-## 🤝Contributing
+### Release checklist
 
-For contribution guidelines, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+1. Review the branches, tags, history, issues, pull requests and attachments
+   that will be visible when the repository becomes public. Confirm SPC's
+   approved licensing terms for reuse of the starter files.
+2. Merge the reviewed starter kit changes into the default branch. In the
+   repository's **Settings**, select **Template repository**. GitHub uses the
+   default branch when staff create a repository with the default options.
+   [GitHub template settings](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository)
+3. Set the repository visibility to **Public** and enable **Private
+   vulnerability reporting**. Verify that the **Security** tab offers **Report
+   a vulnerability** to visitors. [Repository visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+   · [Private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)

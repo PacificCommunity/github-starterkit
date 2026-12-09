@@ -1,69 +1,84 @@
-# Using github-starterkit
+# Set up an SPC application repository
 
-This repository is a starting point for a new application repository. The files are placed at the repository root so you can clone it, fill in the details, and add application code.
+Create your repository using **Use this template → Create a new repository**
+on the [SPC GitHub Starter Kit](https://github.com/PacificCommunity/github-starterkit).
+Choose **PacificCommunity** as the owner and use the visibility approved for
+your project. Leave **Include all branches** unchecked to use the default branch.
 
-## Steps
+## Configure your project
 
-Follow these steps to set up your new repository. You can use the [optional setup script](#optional-setup-script) to fill in the project title and description in `README.md` and the metadata in `spc-meta.yml`.
-
-1. Choose a name for your new repository. Use lowercase, hyphen-separated, product-oriented naming (for example, `fisheries-portal-api`).
-2. Clone only the latest commit with Git. Replace `fisheries-portal-api` with the name you chose in step 1.
+1. Clone the new repository, create a setup branch and copy the README scaffold
+   to the root. Replace `fisheries-portal-api` with your repository name and
+   `123` with your setup ticket number.
 
    ```bash
-   git clone --depth 1 https://github.com/PacificCommunity/github-starterkit.git fisheries-portal-api
+   git clone https://github.com/PacificCommunity/fisheries-portal-api.git
+   cd fisheries-portal-api
+   git switch --no-track -c chore/123-initial-setup
+   cp templates/README.md README.md
    ```
 
-   Delete the cloned `.git` directory to remove the starter kit commit and remote.
+2. Update `README.md` with the project name, purpose, setup and development
+   instructions. Fill in `spc-meta.yml` with the exact GitHub repository name,
+   repository type, owners, delivery team, lifecycle state and related
+   repositories as applicable. You can use the [setup helper](#optional-setup-helper)
+   for the README title and description and the metadata fields.
+3. Add the application files, tests and any project-specific configuration such
+   as `.gitignore` entries or deployment settings.
+4. For a public repository, keep `CONTRIBUTING.md` and `SECURITY.md` and adapt them
+   to your project. Enable [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
+   or document another approved private reporting channel in `SECURITY.md`.
+   For a private or internal repository, keep or remove those files as
+   appropriate. If you remove `CONTRIBUTING.md`, also remove its README section.
+5. Remove the starter kit files listed below. Commit the setup changes and open
+   a pull request. The standards check may flag placeholders until you finish
+   the setup.
 
-3. Update `README.md` with the application's purpose and relevant instructions.
-4. Update `spc-meta.yml` with the repository name, type, technical owner, applicable product owner and delivery team, lifecycle state and related repositories.
-5. For a public repository, complete `CONTRIBUTING.md` and `SECURITY.md`, including a real private security reporting channel. For a private repository, keep or remove these two files as appropriate.
-6. Add your application files and any technology-specific files such as `.gitignore`, tests and deployment configuration.
-7. Remove the [starter-only files](#remove-starter-only-files).
-8. Create the new repository in the approved GitHub organisation, initialise Git locally, commit and push your application to the new repository.
+## Remove starter kit files
 
-## Remove starter-only files
+- `START-HERE.md`
+- `templates/README.md`
+- `scripts/setup_project.py`
+- `.github/workflows/repository-standards-tests.yml`
+- `tests/test_validate_repository.py` and `tests/repository_standards_cases.yml`
 
-- Delete `START-HERE.md` after completing setup. Remove the link to it at the top of `README.md` if it is still there.
-- Delete `scripts/setup_project.py` when you finish using the optional setup helper. You can delete it immediately if you fill in the README and metadata by hand.
-- Delete `.github/workflows/repository-standards-tests.yml`, `tests/test_validate_repository.py`, and `tests/repository_standards_cases.yml` from the new application repository. They test the starter kit's validator. Keep any application tests you add.
-- For a private repository, you may delete `CONTRIBUTING.md` and `SECURITY.md`. Remove the contribution link from `README.md` if you delete `CONTRIBUTING.md`. Public repositories must keep and complete both files.
+Keep `README.md` and `spc-meta.yml`, along with
+`.github/workflows/repository-standards.yml` and `scripts/validate_repository.py`.
+The workflow and validator work together to check your repository on pull
+requests and pushes to the default branch.
 
-Keep `README.md` and `spc-meta.yml` in every repository. Keep `.github/workflows/repository-standards.yml` and `scripts/validate_repository.py` together to validate the new repository in GitHub Actions.
+## SPC repository standards
 
-## Minimum governance requirements
+- Use a lowercase, hyphen-separated, product-oriented repository name.
+- Keep `README.md` and `spc-meta.yml` in every repository. Public repositories
+  also need `CONTRIBUTING.md` and `SECURITY.md`.
+- Record at least one Technical Owner role. Active and maintenance repositories
+  also need a Product Owner role and a Delivery Team.
+- Choose one repository type (`product`, `shared` or `platform`) and one
+  lifecycle state (`prototype`, `active`, `maintenance` or `archived`).
 
-- All repositories: `README.md` and `spc-meta.yml`.
-- Public repositories: also `CONTRIBUTING.md` and `SECURITY.md`.
-- At least one Technical Owner is required.
-- Product Owner and Delivery Team are required for active and maintenance repositories.
-- Lifecycle state: `prototype`, `active`, `maintenance` or `archived`.
-- Repository type: `product`, `shared` or `platform`.
+The validator checks repository naming, required files and metadata. In review,
+check that the README explains how to use the application and that the private
+reporting channel documented by a public repository works.
 
-## Optional setup script
+## Optional setup helper
 
-Run the setup helper with Python 3.9 or newer to update the project title and description in `README.md` and fill in `spc-meta.yml`.
+After copying the README scaffold, run the helper from the repository root with
+Python 3.9 or newer. On Windows, use the equivalent Python commands for your shell.
 
 ```bash
-python3 -m pip install ruamel.yaml
-python3 scripts/setup_project.py
+python3 -m venv .venv
+.venv/bin/python -m pip install ruamel.yaml
+.venv/bin/python scripts/setup_project.py
 ```
 
-Press Enter at any prompt to keep the current value. Rerun the helper whenever you have more details.
+Press Enter to keep a current value or skip an action. You can rerun the helper
+until setup is complete.
 
-## Optional additions
+You can also use the same environment to run the repository standards check
+locally. Substitute your GitHub repository name and its actual visibility.
 
-Use a suitable `.gitignore` for your application language. Depending on the project, consider `LICENSE` (after approval of licensing terms), `CODE_OF_CONDUCT.md`, `CHANGELOG.md`, and GitHub issue/pull request templates. These are not additional mandatory files under the referenced governance model.
-
-Source: Architecture - GitHub Organisation Model for SPC v0.4 (22 September 2026), sections 5-7 and appendices. Templates are adapted for direct cloning and use.
-
-## Repository standards checks
-
-The GitHub Actions workflow checks application repositories on pull requests and
-pushes to the default branch. It checks repository naming, required files,
-ownership and lifecycle metadata, and the starter security contact placeholder.
-
-During review, confirm that the repository name is product-oriented, the README
-explains the application and how to use it, and the application-specific files
-are present. For public repositories, confirm that the contribution guidance
-is complete and the documented private security reporting channel works.
+```bash
+.venv/bin/python scripts/validate_repository.py \
+  --owner PacificCommunity --name fisheries-portal-api --visibility private
+```

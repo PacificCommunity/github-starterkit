@@ -1,6 +1,7 @@
 # SPC Repository Metadata
 # This file is the authoritative source of repository metadata.
-# Replace placeholders with the appropriate information.
+# In a repository created from the SPC GitHub Starter Kit, replace the
+# placeholders with your project's approved metadata.
 
 repository:
   name: "<repository-name>"
