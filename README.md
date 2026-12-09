@@ -2,34 +2,30 @@
 
 <!-- spc-starter-kit-readme -->
 
-Use this template to create an application repository in the Pacific Community
-(SPC) GitHub organisation. It includes a project README scaffold, SPC ownership
-and lifecycle metadata, contribution and security guidance, and an automated
-repository standards check.
+A starting point for SPC staff creating an application repository in
+`PacificCommunity`. It includes a project README, SPC ownership and lifecycle
+metadata, and a GitHub Actions check for repository standards.
 
-## Start by cloning the starter kit
+## Get started
 
-Open a terminal and run the command below. Replace `my-project` with
-your project's repository name. On Windows, use Git Bash.
+Open a terminal (Git Bash on Windows). In the command below, replace
+`my-project` with your intended repository name.
 
 ```bash
 git clone https://github.com/PacificCommunity/github-starterkit.git my-project
 ```
 
-Open [START-HERE.md](START-HERE.md) in the folder you just created. It shows you
-how to replace this README with `templates/README.md`, customise the project and
-publish it to `PacificCommunity`.
+Follow [START-HERE.md](START-HERE.md) in the new folder to replace this README
+with the project scaffold, fill in the SPC metadata, and publish to GitHub.
+You can also [create your project using GitHub's template button](START-HERE.md#use-the-github-template-button).
 
-If you prefer to start on GitHub, use **Use this template → Create a new
-repository** and follow the [GitHub setup option](START-HERE.md#optional-create-the-repository-on-github-first).
+## Work on the starter kit
 
-## Maintain the starter kit
+For changes to the starter kit itself, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Report vulnerabilities privately using [SECURITY.md](SECURITY.md).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for pull request guidelines and
-[SECURITY.md](SECURITY.md) for private vulnerability reporting.
-
-Run the validator tests from the repository root with Python 3.12, the version
-used in GitHub Actions.
+Run the checks from the starter kit folder with Python 3.12, the version used
+by GitHub Actions.
 
 ```bash
 python3 -m venv .venv
