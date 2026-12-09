@@ -37,4 +37,4 @@ python3 -m venv .venv
 
 ## License
 
-The starter kit is available under the [MIT License](LICENSE).
+The starter kit uses the [MIT License](LICENSE). Your project can use its own approved licence.

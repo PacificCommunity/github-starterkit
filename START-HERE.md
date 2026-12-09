@@ -68,10 +68,9 @@ after you have copied the README and finished any optional setup commands.
 
 Keep your customised `README.md` and `spc-meta.yml`. Keep
 `.github/workflows/repository-standards.yml` and `scripts/validate_repository.py`
-together so GitHub can run the standards check. Retain the starter kit's MIT
-copyright and permission notices in `LICENSE` when you keep copies or
-substantial portions of its files. Use the approved licensing terms for the
-code you add.
+together so GitHub can run the standards check.
+
+If your project uses a different licence, put it in `LICENSE` and keep the original MIT licence in `LICENSES/MIT.txt` for any retained starter kit material.
 
 ## 4. Publish and check the project
 
