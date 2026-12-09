@@ -62,6 +62,10 @@ Keep `README.md` and `spc-meta.yml`, along with
 `.github/workflows/repository-standards.yml` and `scripts/validate_repository.py`.
 The workflow runs the validator in GitHub Actions after you publish the project.
 
+Keep the starter kit's MIT copyright and permission notices with any copies or
+substantial portions of the starter kit you retain. Use the licensing terms
+approved for the code you add to the project.
+
 ## Publish the project to GitHub
 
 If you cloned the starter kit directly, create an empty repository in

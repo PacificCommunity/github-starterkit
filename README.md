@@ -39,16 +39,6 @@ python3 -m venv .venv
   --owner PacificCommunity --name github-starterkit --visibility public
 ```
 
-### Release checklist
+## License
 
-1. Review the branches, tags, history, issues, pull requests and attachments
-   that will be visible when the repository becomes public. Confirm SPC's
-   approved licensing terms for reuse of the starter files.
-2. Merge the reviewed starter kit changes into the default branch. In the
-   repository's **Settings**, select **Template repository**. GitHub uses the
-   default branch when staff create a repository with the default options.
-   [GitHub template settings](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository)
-3. Set the repository visibility to **Public** and enable **Private
-   vulnerability reporting**. Verify that the **Security** tab offers **Report
-   a vulnerability** to visitors. [Repository visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
-   · [Private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
+The starter kit is available under the [MIT License](LICENSE).
