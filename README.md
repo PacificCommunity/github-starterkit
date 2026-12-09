@@ -7,17 +7,21 @@ Use this template to create an application repository in the Pacific Community
 and lifecycle metadata, contribution and security guidance, and an automated
 repository standards check.
 
-## Create a repository
+## Start by cloning the starter kit
 
-1. On GitHub, select **Use this template → Create a new repository**.
-2. Select **PacificCommunity** as the owner. Enter a product-oriented name,
-   such as `fisheries-portal-api`, and choose the visibility approved for the
-   project. Leave **Include all branches** unchecked.
-3. Create the repository and follow [START-HERE.md](START-HERE.md) in the new
-   repository to fill in the project details and run the standards check.
+Open a terminal and run the command below. Replace `my-project` with
+your project's repository name. On Windows, use Git Bash.
 
-If **PacificCommunity** is unavailable in the owner list, ask an organisation
-administrator to create the repository or grant you permission.
+```bash
+git clone https://github.com/PacificCommunity/github-starterkit.git my-project
+```
+
+Open [START-HERE.md](START-HERE.md) in the folder you just created. It shows you
+how to replace this README with `templates/README.md`, customise the project and
+publish it to `PacificCommunity`.
+
+If you prefer to start on GitHub, use **Use this template → Create a new
+repository** and follow the [GitHub setup option](START-HERE.md#optional-create-the-repository-on-github-first).
 
 ## Maintain the starter kit
 

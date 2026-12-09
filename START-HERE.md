@@ -1,20 +1,37 @@
 # Set up an SPC application repository
 
-Create your repository using **Use this template → Create a new repository**
-on the [SPC GitHub Starter Kit](https://github.com/PacificCommunity/github-starterkit).
-Choose **PacificCommunity** as the owner and use the visibility approved for
-your project. Leave **Include all branches** unchecked to use the default branch.
+## Clone the starter kit
+
+If you completed the clone command in the README, use the folder you already
+created. Otherwise, open a terminal (Git Bash on Windows) and run this command.
+Replace `my-project` with a lowercase, hyphen-separated name for your
+project.
+
+```bash
+git clone https://github.com/PacificCommunity/github-starterkit.git my-project
+```
+
+Once the clone finishes, open the newly created folder in your file manager.
+Show hidden items and delete the `.git` folder inside it. That folder holds the
+starter kit's Git history and its connection to the starter kit on GitHub.
+Keep the `.github` folder, which contains the automated checks.
+
+## Optional: create the repository on GitHub first
+
+On the [SPC GitHub Starter Kit](https://github.com/PacificCommunity/github-starterkit),
+select **Use this template → Create a new repository**. Choose
+**PacificCommunity** as the owner and select the visibility approved for the
+project. In the new repository, select **Code** and copy the HTTPS URL. Run
+`git clone` followed by the copied URL. Keep the new repository's `.git` folder
+and continue with the steps below.
 
 ## Configure your project
 
-1. Clone the new repository, create a setup branch and copy the README scaffold
-   to the root. Replace `fisheries-portal-api` with your repository name and
-   `123` with your setup ticket number.
+1. In your terminal, open the new project folder and copy the project README
+   scaffold over the root `README.md`. Use your folder name in the `cd` command.
 
    ```bash
-   git clone https://github.com/PacificCommunity/fisheries-portal-api.git
-   cd fisheries-portal-api
-   git switch --no-track -c chore/123-initial-setup
+   cd my-project
    cp templates/README.md README.md
    ```
 
@@ -26,13 +43,12 @@ your project. Leave **Include all branches** unchecked to use the default branch
 3. Add the application files, tests and any project-specific configuration such
    as `.gitignore` entries or deployment settings.
 4. For a public repository, keep `CONTRIBUTING.md` and `SECURITY.md` and adapt them
-   to your project. Enable [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
-   or document another approved private reporting channel in `SECURITY.md`.
-   For a private or internal repository, keep or remove those files as
-   appropriate. If you remove `CONTRIBUTING.md`, also remove its README section.
-5. Remove the starter kit files listed below. Commit the setup changes and open
-   a pull request. The standards check may flag placeholders until you finish
-   the setup.
+   to your project. The starter security policy uses GitHub private reporting.
+   If your project uses another approved private reporting channel, document
+   it in `SECURITY.md`. For a private or internal repository, keep or remove
+   those files as appropriate. If you remove `CONTRIBUTING.md`, also remove its
+   README section.
+5. Remove the starter kit files listed below, then publish your project.
 
 ## Remove starter kit files
 
@@ -44,8 +60,26 @@ your project. Leave **Include all branches** unchecked to use the default branch
 
 Keep `README.md` and `spc-meta.yml`, along with
 `.github/workflows/repository-standards.yml` and `scripts/validate_repository.py`.
-The workflow and validator work together to check your repository on pull
-requests and pushes to the default branch.
+The workflow runs the validator in GitHub Actions after you publish the project.
+
+## Publish the project to GitHub
+
+If you cloned the starter kit directly, create an empty repository in
+`PacificCommunity` with the approved visibility. Leave GitHub's options to add
+a README, `.gitignore` and licence unchecked. Then follow GitHub's guide to
+initialise Git in your project folder, save your first commit and upload it to
+the new repository. [Add local code to GitHub](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
+
+If you already created your project repository with **Use this template**,
+commit and push your changes to that repository.
+
+After uploading, open the project's **Actions** tab to see the repository
+standards check. If the public project uses the starter security policy,
+enable [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
+in its settings.
+
+If you cannot create a repository in `PacificCommunity`, ask an organisation
+administrator for help.
 
 ## SPC repository standards
 
@@ -80,5 +114,5 @@ locally. Substitute your GitHub repository name and its actual visibility.
 
 ```bash
 .venv/bin/python scripts/validate_repository.py \
-  --owner PacificCommunity --name fisheries-portal-api --visibility private
+  --owner PacificCommunity --name my-project --visibility private
 ```
