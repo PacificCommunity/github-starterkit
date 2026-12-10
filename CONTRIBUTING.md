@@ -6,10 +6,8 @@ Thanks for your interest in contributing!
 
 1. Fork and clone the repository. If you already have write access, you can
    create a branch from `main` in the SPC repository.
-2. Make your changes. If you change the project scaffold, follow
-   [START-HERE.md](START-HERE.md) in a separate copy to check the setup steps.
-3. Run the [local checks](README.md#work-on-the-starter-kit) before submitting
-   a pull request to `main`.
+2. Make your changes and run the project's local checks before submitting
+   a pull request to `main`. Ensure it is linked to an existing ticket.
 
 ## Reporting Issues
 

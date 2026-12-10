@@ -1,4 +1,4 @@
-"""Validate the repository standards documented in START-HERE.md."""
+"""Validate the SPC repository standards documented in README.md."""
 
 import argparse
 import re

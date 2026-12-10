@@ -19,6 +19,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install ruamel.yaml
+      - name: Run starter kit regression tests
+        if: github.repository == 'PacificCommunity/github-starterkit'
+        run: python -B -m unittest discover -s tests -v
       - name: Validate repository standards
         env:
           REPOSITORY_OWNER: ${{ github.repository_owner }}
