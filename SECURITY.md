@@ -2,9 +2,10 @@
 
 ## Reporting a Vulnerability
 
-On GitHub, open this repository’s **Security** tab and select **Report a
-vulnerability** to send a private report to the maintainers. Please avoid
-posting vulnerability details in public issues, discussions or pull requests.
+On GitHub, open this repository’s **Advisories** page from the security tab
+and select **Report a vulnerability** to send a private report to the
+maintainers. Please avoid posting vulnerability details in public issues,
+discussions or pull requests.
 
 Please include:
 

@@ -7,8 +7,9 @@ visibility for your project. The commands below use `my-project` as an example.
 
 ## 1. Clone the starter kit
 
-If you prefer to create the repository on GitHub first, follow the
-[GitHub template steps](#use-the-github-template-button).
+If **Use this template** is available on GitHub, you can follow the
+[GitHub template steps](#use-the-github-template-button) to create the
+repository there first.
 
 Open a terminal (Git Bash on Windows). Replace `my-project` with your project
 name. Run this command once. If you already cloned from the README, open the
@@ -42,7 +43,9 @@ cp templates/README.md README.md
 - **`CONTRIBUTING.md` and `SECURITY.md`**. Keep and adapt both for a public
   repository. The starter security policy uses GitHub private vulnerability
   reporting. If the project uses another approved private channel, update
-  `SECURITY.md`. For a private or internal repository, these files are optional.
+  `SECURITY.md`. Replace the starter kit's setup and test instructions in
+  `CONTRIBUTING.md` with the instructions for your project. For a private or
+  internal repository, these files are optional.
   If you delete `CONTRIBUTING.md`, remove the Contributing section from your README.
 
 | Metadata field | What to enter |
@@ -66,6 +69,10 @@ after you have copied the README and finished any optional setup commands.
 - `tests/test_validate_repository.py`
 - `tests/repository_standards_cases.yml`
 
+Review `AGENTS.md` and adapt or remove the starter kit's Git conventions for
+your project. Check the links in your customised `CONTRIBUTING.md` before
+publishing.
+
 Keep your customised `README.md` and `spc-meta.yml`. Keep
 `.github/workflows/repository-standards.yml` and `scripts/validate_repository.py`
 together so GitHub can run the standards check.
@@ -88,10 +95,13 @@ standards**. If the check fails, open the run to see what needs fixing.
 
 If your public project uses the starter security policy, enable **Private
 vulnerability reporting** in the project's settings. Verify that visitors can
-find **Report a vulnerability** on the **Security** tab.
+find **Report a vulnerability** on the repository's **Advisories** page.
 [Configure private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
 
 ## Use the GitHub template button
+
+These steps apply when template mode is enabled on the starter kit. If the
+button is unavailable, follow [step 1](#1-clone-the-starter-kit).
 
 On the starter kit's GitHub page, select **Use this template → Create a new
 repository**. Choose **PacificCommunity** as the owner, enter the repository
