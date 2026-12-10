@@ -10,7 +10,7 @@ contribution and security policies, and an automated repository standards check.
 
 1. Clone or download a copy of this repository (remove the .git folder if cloned)
 2. Update the [README.md](README.md) and [spc-meta.yml](spc-meta.yml) files
-3. For public repositories also update [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [LICENSE.md](LICENSE.md) files.
+3. For public repositories also update [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [LICENSE](LICENSE) files.
 4. Update or remove [AGENTS.md](AGENTS.md) file.
 5. [Clean up unneeded files](#post-setup-cleanup).
 
