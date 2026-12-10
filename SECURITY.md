@@ -2,11 +2,10 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please do not open a public issue.
-
-Instead, report it privately using the following contact:
-
-- Security contact: <approved security contact or private reporting channel>
+On GitHub, open this repository’s **Advisories** page from the security tab
+and select **Report a vulnerability** to send a private report to the
+maintainers. Please avoid posting vulnerability details in public issues,
+discussions or pull requests.
 
 Please include:
 

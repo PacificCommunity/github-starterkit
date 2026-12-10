@@ -1,0 +1,32 @@
+# SPC Repository Metadata
+# This file is the authoritative source of repository metadata.
+# In a repository created from the SPC GitHub Starter Kit, replace the
+# placeholders with your project's approved metadata.
+
+repository:
+  name: "<repository-name>" # Exact GitHub repository name, such as "my-project".
+  # product = an application or service that serves a specific user need.
+  # shared = a reusable library, component or tool used by multiple projects.
+  # platform = infrastructure or services that other applications build on or run on.
+  type: "product" # product | shared | platform
+
+ownership:
+  technical_owners:
+    - role: "<role name>" # At least one technical owner role is required, such as "Engineering Lead".
+      name: "<optional person name>" # Optional. Replace with a person's name or remove this field.
+
+  product_owner:
+    role: "<role name>" # Required when lifecycle.state is active or maintenance.
+    name: "<optional person name>" # Optional. Replace with a person's name or remove this field.
+
+  delivery_team: "<team | programme | project | division>" # Required when lifecycle.state is active or maintenance.
+
+lifecycle:
+  # prototype = experimental work used to test an idea or approach.
+  # active = supported and under ongoing development.
+  # maintenance = supported with fixes and security updates, with limited feature work.
+  # archived = retired and kept for reference, with no ongoing support or updates.
+  state: "prototype" # prototype | active | maintenance | archived
+
+links:
+  related_repositories: [] # List related repositories as "owner/repo" entries, or leave [] if there are none.
